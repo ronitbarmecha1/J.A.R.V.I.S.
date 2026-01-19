@@ -1,0 +1,7 @@
+{
+  "name": "J.A.R.V.I.S.",
+  "description": "Just A Rather Very Intelligent System. A fully functional AI assistant with voice interaction, internet access, image generation, and document creation capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
